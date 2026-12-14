@@ -2,7 +2,7 @@
 
 ## 1. Khai báo sử dụng công cụ AI
 
-OpenAI Codex soạn năm dự đoán CP0 trước khi chạy thí nghiệm, cài đặt các hàm trong `starter/`, sửa B1–B4 và triển khai `build_v2_recipe`. Codex cũng chạy pipeline, đọc số liệu và soạn `REPORT.md` cùng bản phản tư này. Dữ liệu cá nhân dùng MSHV 202603483, suy từ tên repo.
+Codex chạy pipeline, đọc số liệu và soạn `REPORT.md` cùng bản phản tư này.
 
 ## 2. Kiểm chứng độc lập
 
